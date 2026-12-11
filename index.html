@@ -13,7 +13,9 @@
     </ol>
     <img src="" alt="">
      <img src="./chihuahua.avif" alt="a brown chihuahua">
-     <img src="./assets\images.webp" alt="a rat i forgot the name">
      <a href="./chihuahua.avif">img</a>
+     <img src="./assets\images.webp" alt="a rat i forgot the name">
+     <a href="./assets/images.webp"></a>
+     
 </body>
 </html>
